@@ -1,0 +1,12 @@
+# Sab kuch ignore karo (extension wale na bina extension wale binaries)
+*
+
+# Folders ko dekhne do, taaki neeche ke allow rules kaam karein
+!*/
+
+# Sirf ye files track hongi
+!*.c
+!*.h
+!.gitignore
+!.vscode/
+!.vscode/*.json
